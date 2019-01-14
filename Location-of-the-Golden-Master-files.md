@@ -1,0 +1,5 @@
+When calling `re.capTest`, recheck either creates a diff with the existing Golden Master, or creates the Golden Master and fails the test. 
+
+Note that it is important to fail the test if no Golden Master is found. This happens the first time you execute the test. But it can also happen for a variety of reasons, such as someone forgetting to add the Golden Master to the version control system or renaming a test or folder. If such is the reason that recheck cannot verify the Golden Master, then you want it to fail.
+
+If you want to configurable where Recheck puts its Golden Master, you do so via a piece of code. The reason for this is, that we usually don’t want a fixed name, but a name per test or per suite. To determine where to put the Golden Master, the `RecheckImpl` relays on its passed `FileNamerStrategy`, which in turn yields a `FileNamer`. The default `FileNamerStrategy` is the `MavenConformFileNamerStrategy`, of which you can find the code here: https://github.com/retest/recheck/blob/master/src/main/java/de/retest/recheck/MavenConformFileNamerStrategy.java
