@@ -5,3 +5,4 @@ Please feel free to correct anything outdated or wrong, improve any wording or a
 # Table of contents
 
 [Location of the Golden Master files](https://github.com/retest/recheck/wiki/Location-of-the-Golden-Master-files)
+[Reuse Golden Master files](https://github.com/retest/recheck/wiki/Reuse-Golden-Master-files)
