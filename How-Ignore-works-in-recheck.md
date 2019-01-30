@@ -14,8 +14,4 @@ The advantages of this approach are as follows:
 
 When creating a diff, recheck first matches every element of the Golden Master to every element of the current state. Then the diff is created for those "matched" elements. This way, it doesn't matter if the order or placement changes.
 
-But if there are irrelevant attributes that differ, they can confuse the matching algorithm. E.g. for many web pages, the ID attribute is a great identifier. But with some frameworks, the ID attribute is generated randomly.  When additional, "real" changes come on top, this can sometimes confuse the matching algorithm. So in those cases, you want to ignore the ID attribute during matching. 
-
-Following the [separation of concern principle](https://en.wikipedia.org/wiki/Separation_of_concerns), we have a separate Interface for these use case. 
-
-Usually, you want to use 
+But if there are irrelevant attributes that differ, they can confuse the matching algorithm. E.g. for many web pages, the ID attribute is a great identifier. But with some frameworks, the ID attribute is generated randomly.  When additional, "real" changes come on top, this can sometimes confuse the matching algorithm. So in those cases, you want to ignore the ID attribute during matching. However, these attributes are usually ignored globally. So for those cases, we have a simple [system property](https://docs.oracle.com/javase/tutorial/essential/environment/sysprop.html) that can be set: `de.retest.recheck.ignore.attributes` and contains a list of globally ignored attributes.
