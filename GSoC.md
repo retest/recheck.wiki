@@ -44,3 +44,42 @@ We would like to create a plugin for a) integrating recheck-web checks as well a
 _tag:_ `own`
 
 Nothing you like? We are open for your own ideas, be it something based on [existing issues](https://github.com/retest/recheck/issues) or something entirely new.
+
+## Application instructions
+
+With the GSoC, we want to give you the opportunity to dig deep into the recheck universe and become part of our great team.
+
+A single mentor will at most take care of two students. This way, we can ensure that you get the best support possible from your mentor. At the same, we expect you to work independently and responsibly.
+
+Convince us that you are the right candidate and change the way people think about software testing together with us.
+
+In order to prepare for your internship, please note the following things.
+
+### Remember the GSoC Timeline
+
+Besides deadlines for your proposal and your evaluation, bear in mind that GSoC is about making a lasting contribution to an open source project. That is, you are supposed to code for almost 3 months (May 27 – August 26). Make sure you are able and willing to do this.
+
+### Write a good proposal
+
+Your proposal gives us the chance to get to know you. The more we know about you, the better we can assess if we can have a great time together this summer. Make sure that you at least provide the following information:
+
+* What is your name?
+* Where do you live (and in which time zone)?
+* What are you studying?
+* What did you do in the past?
+* What is your experience when it comes to software testing?
+* Have you ever contributed to an open source project?
+* How can we contact you (e.g. mail)?
+* Do you have twitter, a blog, or a website?
+* Why recheck?
+* Which project did you chose and why?
+* What can we expect from you? What do expect from us?
+* Which deliverables would you like to submit? What would be your schedule?
+
+### Submit early and have a look at our comments
+
+You are supposed to apply via https://summerofcode.withgoogle.com/ using your Google account. If you submit early, you have the opportunity to receive comments from your possible mentor, which allows you to update your proposal.
+
+### Get familiar with our technologies
+
+We mostly do Java, although a few projects may include other programming languages such as Python or JavaScript. We use Git on GitHub and we prefer pull requests and code reviews at an early stage of development. Other tools are, e.g., Maven and Travis. If you get familiar with this stack, contributing will be simple and easy.
