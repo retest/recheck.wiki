@@ -1,15 +1,13 @@
-# Google Summer of Code (GSoC)
-
 This our wiki page for Google Summer of Code (GSoC) applicants. Please feel free to ask us question any time.
 
-## Mentors
+# Mentors
 
 * [Jeremias Rößler](https://github.com/roesslerj)
 * [Martin Vietz](https://github.com/martin-v)
 
-## Ideas list
+# Ideas list
 
-### Multiple language SDKs
+## Multiple language SDKs
 
 _tag:_ `sdks`
 
@@ -17,7 +15,7 @@ recheck, respectively, recheck-web currently only offer a Java SDK. We want to p
 
 Besides the concept itself, we would like to have another language prototypically being implemented to see how things work out. Here, we thought about Python or JavaScript with support a corresponding testing framework.
 
-### Improved serialization
+## Improved serialization
 
 _tag:_ `serialization`
 
@@ -25,13 +23,13 @@ At the moment, Golden Master files are being serialized via JAXB as XML and then
 
 We thought about an alternative, less verbose persistence formats such as JSON and a more memory-efficient object hierarchy for these files in order to improve the overall serialization performance and user experience.
 
-### recheck-mobile
+## recheck-mobile
 
 _tag:_ `mobile`
 
 With recheck-web we already implemented recheck for a specific GUI technology, that is, web GUIs. We would like to see a prototypical implementation for mobile (preferably Android) to see how well our approach works here.
 
-### Selenium IDE integration
+## Selenium IDE integration
 
 _tag:_ `side`
 
@@ -39,13 +37,13 @@ The new [Selenium IDE](https://github.com/SeleniumHQ/selenium-ide) is here and a
 
 We would like to create a plugin for a) integrating recheck-web checks as well as b) using recheck-based (e.g. retest ID) as locators.
 
-### Your own idea
+## Your own idea
 
 _tag:_ `own`
 
 Nothing you like? We are open for your own ideas, be it something based on [existing issues](https://github.com/retest/recheck/issues) or something entirely new.
 
-## Application instructions
+# Application instructions
 
 With the GSoC, we want to give you the opportunity to dig deep into the recheck universe and become part of our great team.
 
@@ -55,11 +53,11 @@ Convince us that you are the right candidate and change the way people think abo
 
 In order to prepare for your internship, please note the following things.
 
-### Remember the GSoC Timeline
+## Remember the GSoC Timeline
 
 Besides deadlines for your proposal and your evaluation, bear in mind that GSoC is about making a lasting contribution to an open source project. That is, you are supposed to code for almost 3 months (May 27 – August 26). Make sure you are able and willing to do this.
 
-### Write a good proposal
+## Write a good proposal
 
 Your proposal gives us the chance to get to know you. The more we know about you, the better we can assess if we can have a great time together this summer. Make sure that you at least provide the following information:
 
@@ -76,10 +74,10 @@ Your proposal gives us the chance to get to know you. The more we know about you
 * What can we expect from you? What do expect from us?
 * Which deliverables would you like to submit? What would be your schedule?
 
-### Submit early and have a look at our comments
+## Submit early and have a look at our comments
 
 You are supposed to apply via https://summerofcode.withgoogle.com/ using your Google account. If you submit early, you have the opportunity to receive comments from your possible mentor, which allows you to update your proposal.
 
-### Get familiar with our technologies
+## Get familiar with our technologies
 
 We mostly do Java, although a few projects may include other programming languages such as Python or JavaScript. We use Git on GitHub and we prefer pull requests and code reviews at an early stage of development. Other tools are, e.g., Maven and Travis. If you get familiar with this stack, contributing will be simple and easy.
