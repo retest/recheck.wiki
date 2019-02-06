@@ -1,4 +1,4 @@
-# Google Summer of Code
+# Google Summer of Code (GSoC)
 
 This our wiki page for Google Summer of Code (GSoC) applicants. Please feel free to ask us question any time.
 
