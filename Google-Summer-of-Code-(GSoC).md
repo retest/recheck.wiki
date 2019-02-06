@@ -11,15 +11,15 @@ This our wiki page for Google Summer of Code (GSoC) applicants. Please feel free
 
 _Proposal tag:_ `sdks`
 
-recheck, respectively, recheck-web currently only offer a Java SDK. We want to provide multiple SDKs for major programming languages and integrate our solution(s) in various testing frameworks. In order to do so, it is necessary to come up with a concept, how we can reuse as much code as possible by, e.g., providing a cross-platform protocol other languages may use. (It is probably helpful to have a look at existing solutions that offer SDKs for multiple languages such as [Selenium](https://github.com/SeleniumHQ/selenium).)
+Currently, recheck and recheck-web only offer a Java SDK. We want to provide multiple SDKs for major programming languages and integrate our solution(s) in various testing frameworks. In order to do so, it is necessary to come up with a concept, how we can reuse as much code as possible by, e.g., providing a cross-platform protocol other languages may use. (It is probably helpful to have a look at existing solutions that offer SDKs for multiple languages such as [Selenium](https://github.com/SeleniumHQ/selenium).)
 
-Besides the concept itself, we would like to have another language prototypically being implemented to see how things work out. Here, we thought about Python or JavaScript with support a corresponding testing framework.
+Besides the concept itself, we would like to have another language prototypicaly being implemented to see how things work out. Here, we thought about Python or JavaScript with support a corresponding testing framework.
 
 ## Improved serialization
 
 _Proposal tag:_ `serialization`
 
-At the moment, Golden Master files are being serialized via JAXB as XML and then stored within Git. Since XML is quite verbose, these files quickly become quite large. We also provide a ZIP persitence, but this doesn't integrate out of the box with Git.
+At the moment, some test artifacts are serialized via JAXB as XML and then stored within Git. Since XML is quite verbose, these files quickly become quite large. We also provide a ZIP persistence, but this doesn't integrate out of the box with Git.
 
 We thought about an alternative, less verbose persistence formats such as JSON and a more memory-efficient object hierarchy for these files in order to improve the overall serialization performance and user experience.
 
@@ -35,7 +35,7 @@ _Proposal tag:_ `side`
 
 The new [Selenium IDE](https://github.com/SeleniumHQ/selenium-ide) is here and already offers a great set of features. With its new plugin mechanism, it appears to be straightforward to implemented additional features on top of it.
 
-We would like to create a plugin for a) integrating recheck-web checks as well as b) using recheck-based (e.g. retest ID) as locators.
+We would like to create a plugin for a) integrating recheck-web checks as well as b) using recheck-based (e.g. retest ID) locators.
 
 ## Your own idea
 
@@ -47,7 +47,7 @@ Nothing you like? We are open for your own ideas, be it something based on [exis
 
 With the GSoC, we want to give you the opportunity to dig deep into the recheck universe and become part of our great team.
 
-A single mentor will at most take care of two students. This way, we can ensure that you get the best support possible from your mentor. At the same, we expect you to work independently and responsibly.
+A single mentor will at most take care of two students. This way, we can ensure that you get the best support possible from your mentor. At the same time, we expect you to work independently and responsibly.
 
 Convince us that you are the right candidate and change the way people think about software testing together with us.
 
@@ -70,7 +70,7 @@ Your proposal gives us the chance to get to know you. The more we know about you
 * How can we contact you (e.g. mail)?
 * Do you have twitter, a blog, or a website?
 * Why recheck?
-* Which project (please include the proposal tag) did you chose and why?
+* Which task (please include the proposal tag) did you chose and why?
 * What can we expect from you? What do expect from us?
 * Which deliverables would you like to submit? What would be your schedule?
 
