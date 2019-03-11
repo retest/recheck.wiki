@@ -30,7 +30,7 @@ When recheck runs for the first time, an empty `recheck.ignore` file is created 
 During extraction of the golden master, we generate an [XPath](https://en.wikipedia.org/wiki/XPath) for each element in the website. A typical ignore with this methods looks like this:
 
 ```
-matcher: xpath=HTML[1]/BODY[1]/DIV[3], attribute: outline
+matcher: xpath=HTML[1]/BODY[1]/DIV[3], attribute: text
 matcher: xpath=HTML[1]/BODY[1]/DIV[1]/DIV[1]/DIV[1]
 ```
 
